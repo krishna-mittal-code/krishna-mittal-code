@@ -1,0 +1,56 @@
+{
+  "username": "krishna-mittal-code",
+  "name": "Krishna Mittal",
+  "accent": "#d7ff3c",
+  "roles": ["Full-stack developer", "building AI tools", "CSE @ RKGIT"],
+  "chips": ["Ghaziabad, India", "NCC Cadet"],
+  "headlines": [
+    "Third-year CSE student building full-stack web apps and AI workflows.",
+    "Featured: VyapaarSaathi-AI, GraphoraX, TokenTrim.",
+    "Java DSA, REST APIs, and shipping hackathon prototypes."
+  ],
+  "about": "Third-year B.Tech CSE student at RKGIT (CGPA 8.0/10) building full-stack interfaces and AI-backed tools with React, Next.js, TypeScript, Node.js, FastAPI, and MySQL. My repos include merchant analytics, codebase tracing, and LLM cost-optimization prototypes.",
+  "now": "shipping TokenTrim, refining full-stack projects, and practicing Java DSA.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/krishna-mittal0001",
+      "url": "https://www.linkedin.com/in/krishna-mittal0001/"
+    },
+    {
+      "kind": "website",
+      "label": "VyapaarSaathi",
+      "handle": "vyapaar-saathi-ai.vercel.app",
+      "url": "https://vyapaar-saathi-ai.vercel.app"
+    },
+    {
+      "kind": "website",
+      "label": "GraphoraX",
+      "handle": "graphorax.vercel.app",
+      "url": "https://graphorax.vercel.app/"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "VyapaarSaathi-AI",
+      "description": "AI-powered merchant analytics dashboard with Recharts visualizations and FastAPI endpoints.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "GraphoraX",
+      "description": "Codebase intelligence and decision-tracing prototype using GraphRAG and Neo4j AuraDB.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "TokenTrim",
+      "description": "Next.js and TypeScript web app for trimming LLM prompt costs.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": ["java", "py", "js", "ts", "react", "nextjs", "nodejs", "fastapi", "mysql", "tailwind"]
+}
