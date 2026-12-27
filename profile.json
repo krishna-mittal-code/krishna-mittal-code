@@ -6,10 +6,10 @@
   "chips": ["Ghaziabad, India", "NCC Cadet"],
   "headlines": [
     "Third-year CSE student building full-stack web apps and AI workflows.",
-    "Featured: VyapaarSaathi-AI, GraphoraX, TokenTrim.",
+    "Featured: VyapaarSaathi-AI, TokenTrim.",
     "Java DSA, REST APIs, and shipping hackathon prototypes."
   ],
-  "about": "Third-year B.Tech CSE student at RKGIT (CGPA 8.0/10) building full-stack interfaces and AI-backed tools with React, Next.js, TypeScript, Node.js, FastAPI, and MySQL. My repos include merchant analytics, codebase tracing, and LLM cost-optimization prototypes.",
+  "about": "Third-year B.Tech CSE student at RKGIT (CGPA 8.0/10) building full-stack interfaces and AI-backed tools with React, Next.js, TypeScript, Node.js, FastAPI, and MySQL. My repos include merchant analytics and LLM cost-optimization prototypes.",
   "now": "shipping TokenTrim, refining full-stack projects, and practicing Java DSA.",
   "links": [
     {
@@ -23,12 +23,6 @@
       "label": "VyapaarSaathi",
       "handle": "vyapaar-saathi-ai.vercel.app",
       "url": "https://vyapaar-saathi-ai.vercel.app"
-    },
-    {
-      "kind": "website",
-      "label": "GraphoraX",
-      "handle": "graphorax.vercel.app",
-      "url": "https://graphorax.vercel.app/"
     }
   ],
   "work_subtitle": "things I built",
@@ -38,12 +32,6 @@
       "description": "AI-powered merchant analytics dashboard with Recharts visualizations and FastAPI endpoints.",
       "language": "Python",
       "language_color": "#3572A5"
-    },
-    {
-      "repo": "GraphoraX",
-      "description": "Codebase intelligence and decision-tracing prototype using GraphRAG and Neo4j AuraDB.",
-      "language": "TypeScript",
-      "language_color": "#3178c6"
     },
     {
       "repo": "TokenTrim",
